@@ -54,3 +54,5 @@ Two things are commonly conflated. A business licence with manufacturing in its 
 ## Contact
 
 Questions before ordering: hello@getscopeverify.com
+
+_Last reviewed: 2026-12-13_
